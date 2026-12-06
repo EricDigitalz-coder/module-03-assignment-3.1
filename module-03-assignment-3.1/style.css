@@ -1,0 +1,169 @@
+body {
+    background-color: #f4f6f9;
+    color: #1e293b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+header {
+    background-color: #0f2942;
+    color: #ffffff;
+    padding: 32px 24px;
+    border-radius: 8px;
+    margin-bottom: 28px;
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 2rem;
+    color: #ffffff;
+
+}
+
+h2 {
+    color: #0f2942;
+    border-bottom: 2px solid #d97706;
+    padding-bottom: 6px;
+    margin-top: 32px;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+ul {
+    padding-left: 22px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+a {
+    color: #0f2942;
+    font-weight: 600;
+    text-decoration: underline;
+
+}
+
+a:hover {
+    color: #d97706;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+header nav ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 16px;
+    margin-bottom: 0;
+}
+
+header nav > ul > li {
+    display: inline-block;
+    margin-right: 18px;
+
+}
+
+header nav a {
+    color: #fbbf24;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+#products-section > article {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+#products-section > article:first-of-type {
+    border-top: 4px solid #0f2942;
+}
+
+#products-section > article:last-of-type {
+    border-bottom: 4px solid #64748b;
+}
+
+#products-section article h3 {
+    color: #0f2942;
+    font-size: 1.35rem;
+    margin-top: 0;
+    margin-bottom: 12px;
+
+}
+
+#products-section article h3::first-letter {
+    color: #d97706;
+    font-size: 1.75rem;
+    font-weight: 700;
+
+}
+
+#products-section .price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0f2942;
+
+}
+
+#featured-product {
+    background-color: #fffbeb;
+    border: 2px solid #d97706;
+}
+
+button {
+    background-color: #0f2942;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 18px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+    background-color: #1e40af;
+}
+
+#featured-product > button {
+    background-color: #d97706;
+    color: #ffffff;
+}
+
+#featured-product > button:hover {
+    background-color: #b45309;
+}
+
+button:disabled {
+    background-color: #94a3b8;
+    color: #f8fafc;
+    cursor: not-allowed;
+    opacity: 0.75;
+}
+
+footer {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid #cbd5e1;
+    color: #475569;
+    font-size: 0.9rem;
+}
